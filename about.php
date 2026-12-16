@@ -1,5 +1,5 @@
 <?php
-$members = ['Nguyễn Ngọc Khánh', 'Trịnh Thị Tuyết Nga', 'Trần Thị Liễu', 'Nguyễn Thị Dịu Hiền', 'Chưa cập nhật'];
+$members = ['Nguyễn Ngọc Khánh', 'Trịnh Thị Tuyết Nga', 'Trần Thị Liễu', 'Nguyễn Thị Dịu Hiền', ];
 $functions = ['Quản lý tài khoản và phân quyền', 'Quản lý sách, danh mục và bản sao', 'Tra cứu và tìm kiếm sách', 'Quản lý mượn – trả sách', 'Thống kê và báo cáo'];
 ?>
 <!DOCTYPE html>
