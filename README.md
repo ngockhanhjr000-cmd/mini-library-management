@@ -9,7 +9,7 @@ Trường Đại học Thủ đô Hà Nội.
 2. Trịnh Thị Tuyết Nga
 3. Trần Thị Liễu
 4. Nguyễn Thị Dịu Hiền
-5. Chưa cập nhật
+
 
 ## Chức năng dự kiến
 1. Quản lý tài khoản và phân quyền.
